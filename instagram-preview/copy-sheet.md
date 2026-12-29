@@ -4,7 +4,7 @@ Wording of 29 December 2026. MoonPadel is a competitive padel league and player 
 
 Only words changed. Footage, cuts, music, length, pictures, colours, layout, order, formats and posting times are the same. Anything in [BRACKETS] still needs a real detail.
 
-## Day 1: Dubai, who’s number one?
+## Day 1: Dubai, look down.
 
 Reel, 8:30 PM. Stage: Curiosity. Mix: Gameplay.
 
@@ -12,9 +12,9 @@ Reel, 8:30 PM. Stage: Curiosity. Mix: Gameplay.
 
 | Where | Before | Now |
 | --- | --- | --- |
-| 0:00 to 0:05, the camera drops from the skyline to a dark rooftop court | Dubai, look down. | **Dubai, who’s number one?** |
-| 0:07 to the end, the moon rises over the lit courts | Something big is coming. | **We’re about to find out.** |
-| Cover picture | Something big is coming. | **Dubai, who’s number one?** |
+| 0:00 to 0:05, the camera drops from the skyline to a dark rooftop court (your pick, kept) | Dubai, look down. | Same |
+| 0:07 to the end, the moon rises over the lit courts (kept) | Something big is coming. | Same |
+| Cover picture (kept) | Something big is coming. | Same |
 
 **Caption**
 
@@ -102,7 +102,7 @@ Reel, 8:30 PM. Stage: Awareness. Mix: League education.
 
 | Where | Before | Now |
 | --- | --- | --- |
-| 0:00, four players at the net | 16 players | **16 rivals** |
+| 0:00, four players at the net (kept) | 16 players | Same |
 | 0:02, courts from above (kept) | 4 courts | Same |
 | 0:04, partners celebrate | 6 rounds | **6 rounds to climb** |
 | 0:06, the podium | 1 podium | **1 leaderboard** |
@@ -386,7 +386,7 @@ Reel, when the date is fixed. Stage: Launch. Mix: Registration.
 | --- | --- | --- |
 | 0:00 (kept) | Lights on. | Same |
 | 0:01 (kept) | Courts ready. | Same |
-| 0:02 | 16 players. | **16 rivals.** |
+| 0:02 (kept) | 16 players. | Same |
 | 0:03, the podium | One podium. | **One champion.** |
 | 0:05 to the end, small line | First night | **First league night** |
 | 0:05 to the end (kept) | Tonight. | Same |
