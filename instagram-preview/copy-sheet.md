@@ -8,7 +8,7 @@ Only words changed. Footage, cuts, music, length, pictures, colours, layout, ord
 
 Reel, 8:30 PM. Stage: Curiosity. Mix: Gameplay.
 
-**Objective:** Make padel players in Dubai stop, name names and follow.
+**Objective:** Make padel players in Dubai stop, tag their friends and follow.
 
 | Where | Before | Now |
 | --- | --- | --- |
@@ -18,11 +18,11 @@ Reel, 8:30 PM. Stage: Curiosity. Mix: Gameplay.
 
 **Caption**
 
-> Everyone in Dubai knows the tallest tower. Ask who the best padel player is and you get a hundred different answers.
+> Best view in Dubai? A padel court at night, lights on, and four players who all think they’re going to win.
 >
-> Who’s yours? Tag them. Then follow, because we’re about to find out.
+> Who are your other three? Tag them, then follow to see what’s coming.
 
-**Call to action:** Tag the best player you know and follow the page.
+**Call to action:** Tag your other three players and follow the page.
 
 **Hashtags:** #padeldubai #dubaipadel #dubaisports
 
