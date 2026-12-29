@@ -71,7 +71,7 @@ Reel, 8:30 PM. Stage: Education. Mix: League education.
 
 **Hashtags:** #padeldubai #dubaipadel #padeluae
 
-## Day 4: Don’t open it.
+## Day 4: Your racket is the key.
 
 Poster, 1:00 PM. Stage: Curiosity. Mix: League education.
 
@@ -79,14 +79,14 @@ Poster, 1:00 PM. Stage: Curiosity. Mix: League education.
 
 | Where | Before | Now |
 | --- | --- | --- |
-| Headline (your pick, kept) | Don’t open it. | Same |
-| Line under it (kept) | Not until you have 100 points. | Same |
+| Headline (your pick) | Don’t open it. | **Your racket is the key.** |
+| Line under it | Not until you have 100 points. | **Win 100 points and it opens.** |
 
 **Caption**
 
-> There’s one key to this door: 100 points.
+> No code. No guest list. You play your way through this door.
 >
-> Some players will smash their way there. Others will fight for every game until it opens. Which one are you?
+> Win 100 points and it opens. Some players will smash their way there, others will fight for every game. Which one are you?
 >
 > Tell us in the comments, and follow to see what’s behind it.
 
