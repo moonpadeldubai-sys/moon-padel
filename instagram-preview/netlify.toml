@@ -1,0 +1,5 @@
+# Netlify settings for the Instagram preview (static files, no build step).
+# Netlify project: base directory "instagram-preview", branch claude/project-thread-n7guld.
+# Separate from the website, which has its own netlify.toml on main.
+[build]
+  publish = "public"
